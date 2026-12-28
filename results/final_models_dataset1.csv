@@ -1,0 +1,4 @@
+model,lr,batch_size,weight_decay,test_rows,errors,accuracy,f1
+BERT,3e-05,16,0.1,14912,146,0.990209,0.990204
+DistilBERT,2e-05,16,0.01,14912,141,0.990545,0.99055
+Ensemble (BERT + DistilBERT),,,,14912,94,0.993696,0.993699

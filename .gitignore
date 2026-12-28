@@ -1,0 +1,6 @@
+dataset/
+runs/
+*.zip
+*.pkl
+__pycache__/
+.ipynb_checkpoints/
