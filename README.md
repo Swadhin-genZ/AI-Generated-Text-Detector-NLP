@@ -4,7 +4,11 @@ Is a text written by a person or by an AI? This project compares classical machi
 
 NLP course project at AIUB, made by a team of 4.
 
-[![Watch the showcase video](docs/showcase-cover.jpg)](docs/showcase.mp4)
+
+
+https://github.com/user-attachments/assets/58f993ee-1cc6-493f-9492-90633914c76e
+
+
 
 ## Results
 
