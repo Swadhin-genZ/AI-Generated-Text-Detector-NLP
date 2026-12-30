@@ -123,4 +123,4 @@ Notebooks 05 to 07 need a GPU. We used Kaggle: upload the two clean files there 
 
 I ran the 2e-5 / 32 / 0.01 and 3e-5 / 32 / 0.01 settings for BERT and DistilBERT on both datasets, and wrote the report sections on choosing the best BERT and DistilBERT models.
 
-**Md. Rashedul Islam Shadhin** · [Portfolio](https://rashedswadhin.de5.net)
+**Md. Rashedul Islam Shadhin** · [Portfolio](https://rashedswadhin.me)
